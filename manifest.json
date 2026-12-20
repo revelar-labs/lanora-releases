@@ -1,24 +1,24 @@
 {
-  "version": "0.3.1",
-  "tag": "v0.3.1",
-  "sourceRevision": "c9072107116443a4842087be7bbe03eb63f8235f",
+  "version": "0.3.2",
+  "tag": "v0.3.2",
+  "sourceRevision": "5a1279f02e061d26cfdbde9accdd981f54c6d692",
   "prerelease": false,
   "assets": [
     {
       "os": "windows",
       "arch": "amd64",
       "name": "Lanora-Windows-x64.exe",
-      "sha256": "96c64335e7129e17bee3fb53efb16089f177846d918dbb08c97e1e3764114afa",
-      "size": 25608197,
-      "url": "https://github.com/revelar-labs/lanora-releases/releases/download/v0.3.1/Lanora-Windows-x64.exe"
+      "sha256": "9f51b995bd1f1cfb9aba07739879501a0cfeb2685d0d6ee5de8c12d3cea3eb3a",
+      "size": 25535052,
+      "url": "https://github.com/revelar-labs/lanora-releases/releases/download/v0.3.2/Lanora-Windows-x64.exe"
     },
     {
       "os": "linux",
       "arch": "amd64",
       "name": "Lanora-Linux-amd64.deb",
-      "sha256": "1bc38402b50c3f753fcb03363f4f02d5ba281e61622a31339ab3262170f659ea",
-      "size": 13664416,
-      "url": "https://github.com/revelar-labs/lanora-releases/releases/download/v0.3.1/Lanora-Linux-amd64.deb"
+      "sha256": "cf84fc918e251a18a679126690e6710f50953981e388416f117743863cc1599a",
+      "size": 13648680,
+      "url": "https://github.com/revelar-labs/lanora-releases/releases/download/v0.3.2/Lanora-Linux-amd64.deb"
     }
   ]
 }
